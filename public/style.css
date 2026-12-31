@@ -1,0 +1,16 @@
+:root{--bg:#eef1f8;--card:#fff;--ink:#18213d;--accent:#3346d3;--soft:#616b8a;--line:#d5daea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Trebuchet MS",system-ui,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:14px max(16px,calc(50% - 300px));background:var(--accent);color:#fff}
+header a,header button{color:#fff;background:none;border:0;margin-left:12px;text-decoration:none}
+header .brand{margin:0;font-size:1.4rem;font-weight:bold}
+main{max-width:632px;margin:auto;padding:16px}
+article,form,.profile{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:12px}
+input,textarea{width:100%;padding:10px;margin-bottom:8px;border:1px solid var(--line);border-radius:6px;font:inherit}
+button{font:inherit;cursor:pointer;background:var(--accent);color:#fff;border:1px solid var(--accent);border-radius:6px;padding:6px 14px}
+button.quiet{background:none;color:var(--accent)}
+a{color:var(--accent);font-weight:bold}
+.body{white-space:pre-wrap;overflow-wrap:anywhere}
+small{color:var(--soft);margin-left:8px}
+#msg{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 16px;border-radius:6px}
+#msg:empty{display:none}
